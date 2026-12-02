@@ -6,6 +6,10 @@ is hybrid: MPI processes divide the data, and OpenMP threads calculate
 distances within each process. Sequential, OpenMP-only, and MPI-only programs
 provide correctness and performance comparisons.
 
+**Demo video (1 minute):** [watch on Google Drive](https://drive.google.com/file/d/1vjkjqOjnMPolorruJkm7T4HgH-LPpY15/view?usp=drive_link).
+It explains the hybrid design, shows the four programs running, and compares
+their speedups.
+
 For a command-by-command checklist from a fresh machine to results and graphs,
 see [STEPS_TO_RUN.md](STEPS_TO_RUN.md).
 
